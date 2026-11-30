@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-11-23T17:31:34.256Z",
+  "scrapedAt": "2026-11-30T18:29:26.744Z",
   "myProfile": {
     "handle": "karenlira.adv",
     "followers": 828,
@@ -22,19 +22,28 @@
     {
       "handle": "advogadamarianagoncalves",
       "followers": null,
-      "totalPosts": 91,
+      "totalPosts": 95,
       "totalViews": 0,
-      "totalLikes": -91,
-      "totalComments": 688,
+      "totalLikes": -95,
+      "totalComments": 720,
       "engagementRate": null,
       "topPosts": [
         {
-          "url": "https://www.instagram.com/p/Df5df7Pmt_j/",
-          "caption": "O caixa que paga o escritório em janeiro se decide agora, em novembro, enquanto ainda há tempo de cobrar, vender ou ajustar custo.\n\nDe 20 de dezembro ",
+          "url": "https://www.instagram.com/p/DgP94tnRwL0/",
+          "caption": "Deixa eu te contar quem são essas pessoas.\n\nSão pessoas que eu admiro muito e que dividem comigo algo de muito valor para mim: meus alunos e mentorado",
+          "likes": -1,
+          "comments": 9,
+          "views": null,
+          "timestamp": "2026-11-27T15:10:21.000Z",
+          "type": "Image"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgDk88vGnOj/",
+          "caption": "Antes de pensar em alcance, veja se o seu perfil responde às 4 perguntas que todo possível cliente faz ao chegar nele.\nQuem foi indicado pesquisa o se",
           "likes": -1,
           "comments": 0,
           "views": null,
-          "timestamp": "2026-11-18T21:22:23.000Z",
+          "timestamp": "2026-11-22T19:39:55.000Z",
           "type": "Sidecar"
         },
         {
@@ -47,176 +56,167 @@
           "type": "Sidecar"
         },
         {
-          "url": "https://www.instagram.com/p/DgDk88vGnOj/",
-          "caption": "Antes de pensar em alcance, veja se o seu perfil responde às 4 perguntas que todo possível cliente faz ao chegar nele.\nQuem foi indicado pesquisa o se",
+          "url": "https://www.instagram.com/p/DgI92bHms9W/",
+          "caption": "A Black Friday é dia 27 e, com ela, vem a vontade de dar desconto para fechar contrato. Antes de oferecer, faça esta conta.\n\nNum exemplo simples, 20% ",
           "likes": -1,
           "comments": 0,
           "views": null,
-          "timestamp": "2026-11-22T19:39:55.000Z",
+          "timestamp": "2026-11-24T21:53:41.000Z",
           "type": "Sidecar"
         },
         {
-          "url": "https://www.instagram.com/p/Df5cRC4tCT6/",
-          "caption": "Consulta e atendimento não são a mesma coisa, e muita dona de escritório perde dinheiro justamente por tratar as duas como uma só.\n\nConsulta é serviço",
+          "url": "https://www.instagram.com/p/DgHxtLcREYS/",
+          "caption": "Neste fim de ano, todo o meu tempo de estudo vai para o espanhol. É um estudo leve, e eu gosto muito de fazer.\n\nA rotina que mais gosto: primeiro os e",
           "likes": -1,
-          "comments": 4,
+          "comments": 3,
           "views": null,
-          "timestamp": "2026-11-18T21:12:53.000Z",
+          "timestamp": "2026-11-24T10:48:54.000Z",
           "type": "Video"
         },
         {
-          "url": "https://www.instagram.com/p/Df26NjftUE6/",
-          "caption": "Meu escritório ainda era pequeno quando eu criei os primeiros gargalos: controlava clientes, casos, processos e financeiro à mão.\n\nQuando o escritório",
+          "url": "https://www.instagram.com/p/DgOE02VNQTI/",
+          "caption": "\"Me ajuda a sair desse lugar de ser dona do escritório mas afundada na cadeira da atividade-fim!\" \n\nTrecho do meu podcast sobre o primeiro passo para ",
           "likes": -1,
-          "comments": 4,
+          "comments": 1,
           "views": null,
-          "timestamp": "2026-11-17T21:36:49.000Z",
+          "timestamp": "2026-11-26T21:32:04.000Z",
+          "type": "Video"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgFcjA9Rp4T/",
+          "caption": "5h30. Antes de qualquer cliente, antes de qualquer mensagem, a manhã é minha e da minha casa.\n\nPor muitos anos foi diferente. Eu trabalhava das 7h às ",
+          "likes": -1,
+          "comments": 11,
+          "views": null,
+          "timestamp": "2026-11-23T13:05:30.000Z",
+          "type": "Video"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgGXFOLNeeB/",
+          "caption": "Fechou honorários só por conversa ou por mensagem? Isso é risco. Contrato de honorários se faz por escrito, sempre.\nUm bom contrato deixa claros quatr",
+          "likes": -1,
+          "comments": 1,
+          "views": null,
+          "timestamp": "2026-11-23T21:37:47.000Z",
+          "type": "Video"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgM0kl3NBgo/",
+          "caption": "Posso voltar? No começo de novembro eu levei o meu grupo Mastermind para Mendoza, na Argentina. Seis donas de escritório de advocacia, uma semana para",
+          "likes": -1,
+          "comments": 11,
+          "views": null,
+          "timestamp": "2026-11-26T09:51:28.000Z",
           "type": "Video"
         },
         {
           "url": "https://www.instagram.com/p/DgAwpDHNDcr/",
           "caption": "As 3 últimas séries jurídicas que eu assisti e recomendo.\nE você, é do time que gosta de série jurídica ou prefere outra para o final de semana? \n\n#ad",
           "likes": -1,
-          "comments": 28,
+          "comments": 29,
           "views": null,
           "timestamp": "2026-11-21T17:30:11.000Z",
           "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgC8QQuRb-T/",
-          "caption": "O ano era 2016. 10 anos atrás Marco Aurélio estava completando 6 anos de idade! Hoje 2026 Marco Aurélio completa 16 anos deixando pra trás o artigo 3º",
-          "likes": -1,
-          "comments": 56,
-          "views": null,
-          "timestamp": "2026-11-22T13:47:40.000Z",
-          "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/Df0TslFNYvA/",
-          "caption": "Quantas horas do seu dia vão para tarefas que não exigem uma advogada? Um exercício simples para esta semana.\nAnote um dia comum, de meia em meia hora",
-          "likes": -1,
-          "comments": 4,
-          "views": null,
-          "timestamp": "2026-11-16T21:22:38.000Z",
-          "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/Df0FhgVGpOJ/",
-          "caption": "Quando a semana do escritório começa com o celular tocando, ela costuma terminar com você apagando incêndio.\nUma reunião curta na segunda de manhã, se",
-          "likes": -1,
-          "comments": 1,
-          "views": null,
-          "timestamp": "2026-11-16T19:16:41.000Z",
-          "type": "Sidecar"
-        },
-        {
-          "url": "https://www.instagram.com/p/Df7L9qZRzPH/",
-          "caption": "Todas as manhãs eu ocupo esse lugar. Café na mão, computador ligando e essa vista na minha frente. E  todo dia eu penso a mesma coisa: eu amo o que eu",
-          "likes": -1,
-          "comments": 3,
-          "views": null,
-          "timestamp": "2026-11-19T13:31:46.000Z",
-          "type": "Image"
         }
       ]
     },
     {
       "handle": "_gabriellaibrahim",
       "followers": null,
-      "totalPosts": 129,
+      "totalPosts": 110,
       "totalViews": 0,
-      "totalLikes": 7099,
-      "totalComments": 225,
+      "totalLikes": 4216,
+      "totalComments": 130,
       "engagementRate": null,
       "topPosts": [
         {
-          "url": "https://www.instagram.com/p/DeVCEboJODV/",
-          "caption": "Bem-vindos a minha vida 😂",
-          "likes": 1247,
-          "comments": 16,
-          "views": null,
-          "timestamp": "2026-10-10T21:22:28.000Z",
-          "type": "Image"
-        },
-        {
-          "url": "https://www.instagram.com/p/Dfe0JCfF3KT/",
-          "caption": "Morgan Housel defende que o maior retorno do dinheiro é a autonomia sobre o próprio tempo. Para ele, decidir o que fazer, quando, com quem e por quant",
-          "likes": 736,
-          "comments": 0,
-          "views": null,
-          "timestamp": "2026-11-08T13:00:48.000Z",
-          "type": "Image"
-        },
-        {
-          "url": "https://www.instagram.com/p/DeMMppBAAHX/",
-          "caption": "Não tá fácil produzir conteúdo...",
-          "likes": 711,
-          "comments": 48,
-          "views": null,
-          "timestamp": "2026-10-07T11:29:44.000Z",
-          "type": "Video"
-        },
-        {
           "url": "https://www.instagram.com/p/Dfw1tB4l2rp/",
           "caption": "A advogada ocupada responde cliente do escritório até de madrugada e parece importante para quem vê. A eficiente reserva uma hora do dia para as propo",
-          "likes": 439,
+          "likes": 451,
           "comments": 0,
           "views": null,
           "timestamp": "2026-11-15T13:00:51.000Z",
           "type": "Image"
         },
         {
-          "url": "https://www.instagram.com/p/DfQWGdHCQQT/",
-          "caption": "A conjuntivite tentou parar a gente, mas entregamos nosso melhor no casamento mais lindo e especial do ano. \n\nDoida para receber as fotos e vídeos ofi",
-          "likes": 341,
-          "comments": 19,
+          "url": "https://www.instagram.com/p/DgU41IVDYYK/",
+          "caption": "Eu troquei o esforço pra aparecer por um trabalho que o cliente consegue lembrar e indicar. A advogada que quer ser lembrada define qual problema reso",
+          "likes": 286,
+          "comments": 1,
           "views": null,
-          "timestamp": "2026-11-02T22:08:53.000Z",
-          "type": "Sidecar"
-        },
-        {
-          "url": "https://www.instagram.com/p/DeegKV9FxBK/",
-          "caption": "Mercado, concorrência e economia fogem do controle. \nPosicionamento, entrega e comunicação, não.",
-          "likes": 293,
-          "comments": 5,
-          "views": null,
-          "timestamp": "2026-10-14T13:34:53.000Z",
-          "type": "Image"
-        },
-        {
-          "url": "https://www.instagram.com/p/DfZjrwOl8I1/",
-          "caption": "Warren Buffett diz que leva vinte anos para construir uma reputação e cinco minutos para arruiná-la. A ideia dele é que a confiança se acumula devagar",
-          "likes": 234,
-          "comments": 0,
-          "views": null,
-          "timestamp": "2026-11-06T12:00:48.000Z",
+          "timestamp": "2026-11-29T13:00:49.000Z",
           "type": "Image"
         },
         {
           "url": "https://www.instagram.com/p/DgC3RF1l5U3/",
           "caption": "Warren Buffett diz que a maré alta esconde todo mundo. Enquanto os negócios vão bem, ninguém percebe quem está sem proteção. Quando a maré baixa, apar",
-          "likes": 223,
+          "likes": 252,
           "comments": 3,
           "views": null,
           "timestamp": "2026-11-22T13:00:49.000Z",
           "type": "Image"
         },
         {
-          "url": "https://www.instagram.com/p/DfIm24alx8U/",
-          "caption": "Vejo toda semana escritórios de advocacia que vivem só de indicação. A advogada de contratos que recebe clientes do contador tem três contratos em mar",
-          "likes": 219,
-          "comments": 0,
+          "url": "https://www.instagram.com/p/DgRD00dAeQe/",
+          "caption": "17 anos juntos. \n\nMais tempo ao seu lado do que sem você na minha vida. \n\nQuando paro para pensar nisso passa um filme na minha cabeça. Eu olho para t",
+          "likes": 246,
+          "comments": 13,
           "views": null,
-          "timestamp": "2026-10-30T22:01:26.000Z",
+          "timestamp": "2026-11-28T01:27:34.000Z",
+          "type": "Video"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgI6KS6l9LN/",
+          "caption": "Fiquei pensando nesse caso a semana inteira, porque ele começa numa cena que quem trabalha com criação conhece bem, a reunião em que você mostra o pro",
+          "likes": 240,
+          "comments": 2,
+          "views": null,
+          "timestamp": "2026-11-24T21:21:34.000Z",
           "type": "Sidecar"
         },
         {
-          "url": "https://www.instagram.com/p/DfhSEV1lwSK/",
-          "caption": "Advogado que quer parecer ocupado enche a agenda de reunião sem pauta e responde mensagem em minutos. Enquanto isso, a proposta de honorários de quem ",
-          "likes": 215,
+          "url": "https://www.instagram.com/p/Df14bWKF32U/",
+          "caption": "A advogada coerente constrói reputação sem precisar de uma ideia genial. Ela publica toda semana sobre a mesma área e envia a proposta de honorários n",
+          "likes": 214,
+          "comments": 0,
+          "views": null,
+          "timestamp": "2026-11-17T12:00:52.000Z",
+          "type": "Image"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgHsYmShKR5/",
+          "caption": "Liberdade na advocacia aparece no dia em que você recusa um cliente sem medo de a agenda ficar vazia. A advogada que tem mais de uma porta de entrada ",
+          "likes": 210,
+          "comments": 1,
+          "views": null,
+          "timestamp": "2026-11-24T10:02:15.000Z",
+          "type": "Video"
+        },
+        {
+          "url": "https://www.instagram.com/p/Df7CBEAl0Iy/",
+          "caption": "Adiar uma decisão no escritório tem preço, mesmo quando nenhuma conta chega. A advogada que adia o reajuste de honorários trabalha mais um semestre pe",
+          "likes": 204,
           "comments": 2,
           "views": null,
-          "timestamp": "2026-11-09T12:00:51.000Z",
+          "timestamp": "2026-11-19T12:00:47.000Z",
+          "type": "Image"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgASePXF4W9/",
+          "caption": "Eu levei tempo para largar a ideia de que agenda cheia era escritório avançando. A advogada que passa o dia respondendo mensagem de cliente do escritó",
+          "likes": 175,
+          "comments": 2,
+          "views": null,
+          "timestamp": "2026-11-21T13:00:50.000Z",
+          "type": "Image"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgFVMgwl4pM/",
+          "caption": "Agenda cheia não quer dizer que o escritório esteja andando. A advogada que reorganiza a pasta de clientes e refaz pela quarta vez o modelo de propost",
+          "likes": 158,
+          "comments": 2,
+          "views": null,
+          "timestamp": "2026-11-23T12:00:49.000Z",
           "type": "Image"
         }
       ]
@@ -224,16 +224,43 @@
     {
       "handle": "thaisschaly",
       "followers": null,
-      "totalPosts": 38,
+      "totalPosts": 88,
       "totalViews": 0,
-      "totalLikes": 3492,
-      "totalComments": 500,
+      "totalLikes": 10866,
+      "totalComments": 1999,
       "engagementRate": null,
       "topPosts": [
         {
+          "url": "https://www.instagram.com/p/DdXaDYJhhTV/",
+          "caption": "Quatro projetos, quatro tarefas e uma IA. \n\nÉ essa a estrutura mínima pra automatizar um escritório de um advogado autônomo!\n\nMe segue aqui que eu abr",
+          "likes": 1461,
+          "comments": 28,
+          "views": null,
+          "timestamp": "2026-09-16T22:55:04.000Z",
+          "type": "Video"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgLFbasFRQ_/",
+          "caption": "A gestão mudou a minha vida, e não tem jeito mais honesto de começar este post. \n\nQuando entrei no escritório, eu era associada há 20 dias, cheia de v",
+          "likes": 465,
+          "comments": 25,
+          "views": null,
+          "timestamp": "2026-11-25T17:38:23.000Z",
+          "type": "Sidecar"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgK7rKllab_/",
+          "caption": "Alguns registros desse dia inesquecível ao lado da minha sócia e parceira nessa jornada que é empreender na advocacia!\n\nObrigada @esa_ba e @sarinhaaba",
+          "likes": 411,
+          "comments": 32,
+          "views": null,
+          "timestamp": "2026-11-25T16:13:09.000Z",
+          "type": "Sidecar"
+        },
+        {
           "url": "https://www.instagram.com/p/DfQGg-Gqpgg/",
           "caption": "Conte comigo em todas ✅😮‍💨\n\nTenho tempo para tudo que me faça ser uma diva mais inteligente!",
-          "likes": 314,
+          "likes": 315,
           "comments": 2,
           "views": null,
           "timestamp": "2026-11-02T19:53:12.000Z",
@@ -242,100 +269,73 @@
         {
           "url": "https://www.instagram.com/p/Df5vzCOsY7N/",
           "caption": "Eita que final de ano intenso da peste!! 😂🥹",
-          "likes": 263,
+          "likes": 285,
           "comments": 9,
           "views": null,
           "timestamp": "2026-11-19T00:03:00.000Z",
           "type": "Video"
         },
         {
+          "url": "https://www.instagram.com/p/DbJ0jDCFMQh/",
+          "caption": "O melhor no final, claro! 😂",
+          "likes": 281,
+          "comments": 8,
+          "views": null,
+          "timestamp": "2026-07-23T23:14:40.000Z",
+          "type": "Sidecar"
+        },
+        {
+          "url": "https://www.instagram.com/p/DgL1XH3DF5F/",
+          "caption": "Cinnamon girl 🤎\n\nPor @catarinasilvaph",
+          "likes": 278,
+          "comments": 18,
+          "views": null,
+          "timestamp": "2026-11-26T00:37:14.000Z",
+          "type": "Sidecar"
+        },
+        {
+          "url": "https://www.instagram.com/p/DdSNpt_hkch/",
+          "caption": "Você não precisa de mais horas no dia, precisa parar de executar o que não exige a sua cabeça de sócia.\n\nMe segue aqui que eu mostro toda semana o que",
+          "likes": 263,
+          "comments": 10,
+          "views": null,
+          "timestamp": "2026-09-14T22:30:06.000Z",
+          "type": "Video"
+        },
+        {
           "url": "https://www.instagram.com/p/Ddm3czmhhW2/",
           "caption": "São 5 passos para você começar a estruturar seu escritório!\n\nComenta PLUGIN aqui embaixo que eu te mando o pack pronto de habilidades que executa esse",
-          "likes": 236,
-          "comments": 365,
+          "likes": 238,
+          "comments": 368,
           "views": null,
           "timestamp": "2026-09-22T23:00:04.000Z",
           "type": "Video"
         },
         {
-          "url": "https://www.instagram.com/p/DdSMOIXKfcO/",
-          "caption": "Desculpa para estar arrumada? Quero!",
-          "likes": 197,
-          "comments": 7,
-          "views": null,
-          "timestamp": "2026-09-14T22:19:58.000Z",
-          "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/Df0hcE9BE1y/",
-          "caption": "Um pouco da minha história! 🙂",
-          "likes": 182,
-          "comments": 14,
-          "views": null,
-          "timestamp": "2026-11-15T14:20:38.000Z",
-          "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/DfDsWrklPKG/",
-          "caption": "Comenta GRUPO para acessar o grupo exclusivo de menbros fundadores!!",
-          "likes": 175,
+          "url": "https://www.instagram.com/p/DdVEJKmMlmC/",
+          "caption": "Sim, é isso mesmo que vocês pensaram! O BR virou um circo, o judiciário foi junto, mas a gente precisa seguir fazendo o nosso, né?",
+          "likes": 221,
           "comments": 6,
           "views": null,
-          "timestamp": "2026-10-29T00:13:13.000Z",
-          "type": "Sidecar"
-        },
-        {
-          "url": "https://www.instagram.com/p/DdzOwgPKTv3/",
-          "caption": "Toda vez que você pensar que analisar números é perda de tempo, pensa exatamente na estrutura que essa mulher criou.\n\nSim, essa estrutura pode ser rep",
-          "likes": 164,
-          "comments": 4,
-          "views": null,
-          "timestamp": "2026-09-27T18:16:22.000Z",
+          "timestamp": "2026-09-16T01:06:01.000Z",
           "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/Df9_yNWBSrT/",
-          "caption": "Empreender me ensinou que a gente deve sempre querer os bons conosco e que os melhores sempre se ajudam, não competem entre si!",
-          "likes": 140,
-          "comments": 6,
-          "views": null,
-          "timestamp": "2026-11-20T15:39:23.000Z",
-          "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/Dec_ffKqz0X/",
-          "caption": "Quando e como tudo começou…\n\nNovembro está chegando e nosso Curso de Gestão também 👀",
-          "likes": 128,
-          "comments": 0,
-          "views": null,
-          "timestamp": "2026-10-13T23:31:16.000Z",
-          "type": "Video"
-        },
-        {
-          "url": "https://www.instagram.com/p/DgD8m2RFCLr/",
-          "caption": "🍀✨🌈🦋",
-          "likes": 124,
-          "comments": 4,
-          "views": null,
-          "timestamp": "2026-11-22T23:06:37.000Z",
-          "type": "Sidecar"
         }
       ]
     },
     {
       "handle": "abarbaratorres",
       "followers": null,
-      "totalPosts": 114,
+      "totalPosts": 100,
       "totalViews": 0,
-      "totalLikes": 1719830,
-      "totalComments": 37032,
+      "totalLikes": 1540236,
+      "totalComments": 33435,
       "engagementRate": null,
       "topPosts": [
         {
           "url": "https://www.instagram.com/p/Dd6ZLd3kQVW/",
           "caption": "a necessidade por atenção fede.",
-          "likes": 89378,
-          "comments": 3028,
+          "likes": 89322,
+          "comments": 3025,
           "views": null,
           "timestamp": "2026-09-30T13:01:06.000Z",
           "type": "Sidecar"
@@ -343,35 +343,35 @@
         {
           "url": "https://www.instagram.com/p/DdREfBPkf82/",
           "caption": "parem de idolatrar.",
-          "likes": 87765,
-          "comments": 1850,
+          "likes": 87701,
+          "comments": 1849,
           "views": null,
           "timestamp": "2026-09-14T11:51:24.000Z",
           "type": "Sidecar"
         },
         {
-          "url": "https://www.instagram.com/p/DfFRnq6EQ0n/",
-          "caption": "mude de ambiente.",
-          "likes": 76643,
-          "comments": 232,
-          "views": null,
-          "timestamp": "2026-10-29T14:58:05.000Z",
-          "type": "Sidecar"
-        },
-        {
           "url": "https://www.instagram.com/p/Dfhd04bkfdl/",
           "caption": "por que você lê?",
-          "likes": 76540,
-          "comments": 267,
+          "likes": 82415,
+          "comments": 286,
           "views": null,
           "timestamp": "2026-11-09T13:43:29.000Z",
           "type": "Sidecar"
         },
         {
+          "url": "https://www.instagram.com/p/DfFRnq6EQ0n/",
+          "caption": "mude de ambiente.",
+          "likes": 76846,
+          "comments": 234,
+          "views": null,
+          "timestamp": "2026-10-29T14:58:05.000Z",
+          "type": "Sidecar"
+        },
+        {
           "url": "https://www.instagram.com/p/DctHT5cxLlZ/",
           "caption": "Manu, você é linda!!! @manu_crespos",
-          "likes": 71919,
-          "comments": 6171,
+          "likes": 76815,
+          "comments": 6348,
           "views": null,
           "timestamp": "2026-08-31T12:45:58.000Z",
           "type": "Video"
@@ -379,7 +379,7 @@
         {
           "url": "https://www.instagram.com/p/DdjzGXQmD7i/",
           "caption": "do que precisamos nos proteger?",
-          "likes": 64133,
+          "likes": 64101,
           "comments": 921,
           "views": null,
           "timestamp": "2026-09-21T18:25:03.000Z",
@@ -388,26 +388,26 @@
         {
           "url": "https://www.instagram.com/p/DcbOw4BERAh/",
           "caption": "é um ciclo complexo demais.",
-          "likes": 54365,
-          "comments": 854,
+          "likes": 54323,
+          "comments": 853,
           "views": null,
           "timestamp": "2026-08-24T14:02:14.000Z",
           "type": "Sidecar"
         },
         {
-          "url": "https://www.instagram.com/p/DblE-XoFYj2/",
+          "url": "https://www.instagram.com/p/DgNMf-0lRGU/",
           "caption": ".",
-          "likes": 54273,
-          "comments": 359,
+          "likes": 52981,
+          "comments": 238,
           "views": null,
-          "timestamp": "2026-08-03T13:17:42.000Z",
+          "timestamp": "2026-11-26T13:18:39.000Z",
           "type": "Sidecar"
         },
         {
           "url": "https://www.instagram.com/p/Dew2SffkUbq/",
           "caption": "seja uma pessoa adequada.",
           "likes": 41707,
-          "comments": 580,
+          "comments": 567,
           "views": null,
           "timestamp": "2026-10-21T16:34:27.000Z",
           "type": "Sidecar"
@@ -415,7 +415,7 @@
         {
           "url": "https://www.instagram.com/p/DfFNN8PEQLY/",
           "caption": "👏🏻👏🏻👏🏻",
-          "likes": 41071,
+          "likes": 41068,
           "comments": 1935,
           "views": null,
           "timestamp": "2026-10-29T14:19:37.000Z",
@@ -426,25 +426,16 @@
     {
       "handle": "millenanbg",
       "followers": null,
-      "totalPosts": 91,
+      "totalPosts": 67,
       "totalViews": 0,
-      "totalLikes": 245454,
-      "totalComments": 17096,
+      "totalLikes": 176646,
+      "totalComments": 10796,
       "engagementRate": null,
       "topPosts": [
         {
-          "url": "https://www.instagram.com/p/DZ2SZqCAAUH/",
-          "caption": "Como você tem treinado a sua criatividade?",
-          "likes": 17917,
-          "comments": 19,
-          "views": null,
-          "timestamp": "2026-06-21T12:39:20.000Z",
-          "type": "Sidecar"
-        },
-        {
           "url": "https://www.instagram.com/p/De9YaQTRyFS/",
           "caption": "🤎",
-          "likes": 11007,
+          "likes": 11005,
           "comments": 76,
           "views": null,
           "timestamp": "2026-10-26T13:24:02.000Z",
@@ -453,7 +444,7 @@
         {
           "url": "https://www.instagram.com/p/DaxVLj2msx0/",
           "caption": "Isso que é ser estrategista 😎",
-          "likes": 9108,
+          "likes": 9099,
           "comments": 390,
           "views": null,
           "timestamp": "2026-07-14T10:58:48.000Z",
@@ -462,7 +453,7 @@
         {
           "url": "https://www.instagram.com/p/DcYOiclmn9U/",
           "caption": "Ainda não consigo acreditar… mas meu pedido de casamento pareceu um dorama. \n\nFiquei muito surpresa, eu já tinha marcado esse ensaio de fotos em um pa",
-          "likes": 8059,
+          "likes": 8058,
           "comments": 218,
           "views": null,
           "timestamp": "2026-08-23T10:02:32.000Z",
@@ -471,8 +462,8 @@
         {
           "url": "https://www.instagram.com/p/DaBaDL2ATMV/",
           "caption": "Qual você irá testar primeiro? 🤎✨",
-          "likes": 7917,
-          "comments": 2651,
+          "likes": 7911,
+          "comments": 2649,
           "views": null,
           "timestamp": "2026-06-25T20:17:49.000Z",
           "type": "Sidecar"
@@ -480,46 +471,55 @@
         {
           "url": "https://www.instagram.com/p/DfGF9GUkRK0/",
           "caption": "pra não esquecer",
-          "likes": 7589,
+          "likes": 7591,
           "comments": 75,
           "views": null,
           "timestamp": "2026-10-29T22:35:23.000Z",
           "type": "Sidecar"
         },
         {
-          "url": "https://www.instagram.com/p/DY5btamEXZf/",
-          "caption": "🤓\n\nO Social Lab começa segunda-feira!! 6h de conteúdo com 10 formas de atrair clientes que não choram por desconto! (Com o passo a passo de cada uma ",
-          "likes": 7008,
-          "comments": 131,
-          "views": null,
-          "timestamp": "2026-05-28T21:27:00.000Z",
-          "type": "Sidecar"
-        },
-        {
           "url": "https://www.instagram.com/p/DesXx45xV7o/",
           "caption": "Nem acredito que Deus nos abençoou tão rápido. 🤎 Vivendo todos os sonhos que um dia estavam apenas no meu mural e agora o maior deles…",
-          "likes": 6939,
+          "likes": 6937,
           "comments": 581,
           "views": null,
           "timestamp": "2026-10-19T22:53:17.000Z",
           "type": "Video"
         },
         {
-          "url": "https://www.instagram.com/p/DZU0sVykesI/",
-          "caption": "Boa criação! 🤓",
-          "likes": 6260,
-          "comments": 2813,
+          "url": "https://www.instagram.com/p/Dd6KB6UkShg/",
+          "caption": "quando parecer é mais importante do que ser",
+          "likes": 5141,
+          "comments": 79,
           "views": null,
-          "timestamp": "2026-06-08T12:44:48.000Z",
+          "timestamp": "2026-09-30T10:48:43.000Z",
           "type": "Sidecar"
         },
         {
-          "url": "https://www.instagram.com/p/DY94BQUEc6W/",
-          "caption": "Minha jornada como social media começou em 2018.\n\nNa época, eu era social, diretora de arte, designer, videomaker, editora de vídeos. De tudo um ✨pouc",
-          "likes": 5961,
-          "comments": 32,
+          "url": "https://www.instagram.com/p/DZYFgDnGh6a/",
+          "caption": "Se você quer aprender a usar o Claude para criar conteúdo que soa como você sem cara de IA, comente CCT para receber os detalhes do Claude Content, o ",
+          "likes": 4988,
+          "comments": 680,
           "views": null,
-          "timestamp": "2026-05-30T14:51:20.000Z",
+          "timestamp": "2026-06-09T19:09:23.000Z",
+          "type": "Sidecar"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dfx9sZYmlIx/",
+          "caption": "Casei com o amor da minha vida. 💖💍\n\nNos encontramos, por coincidência, num exato momento e exata hora. Nem 10 minutos antes, nem 10 minutos depois. ",
+          "likes": 4965,
+          "comments": 125,
+          "views": null,
+          "timestamp": "2026-11-15T23:29:47.000Z",
+          "type": "Sidecar"
+        },
+        {
+          "url": "https://www.instagram.com/p/Dd9JUkukaw-/",
+          "caption": "Uma mulher que sabe seu valor, não precisa competir por respeito. \n\nPost inspirado no livro “Between Heaven & Earth”.",
+          "likes": 4934,
+          "comments": 63,
+          "views": null,
+          "timestamp": "2026-10-01T14:40:15.000Z",
           "type": "Sidecar"
         }
       ]
